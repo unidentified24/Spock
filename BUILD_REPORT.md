@@ -15,6 +15,10 @@ The signed release APK is in `Apk/Spock.apk` and `Apk/Spock-3.0.1.apk`. A source
 - Added startup errors to **Settings → About → Copy playback report** for easier diagnosis if a crash persists.
 - Device reproduction remains unavailable: no Android device is attached and the configured emulator does not register with the local debug bridge. The precise device-side crash cause therefore remains unconfirmed.
 
+### Report a reproducible failure
+
+Include the Spock version, phone model, Android version, steps to reproduce, and what you expected to happen. For playback issues, include the selected service and whether the problem affects a single track or several. If the app opens, attach the relevant excerpt from **Settings → About → Copy playback report**. Remove private account details or private media URLs before posting.
+
 ## Playback continuity and local music
 
 - Added a native-stream progress watchdog that refreshes a stalled stream once from its saved position, while respecting intentional pauses, audio-focus pauses, repeat-one, and crossfades.
